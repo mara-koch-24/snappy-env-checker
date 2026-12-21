@@ -1,0 +1,13 @@
+# mara-koch-24 local ignores (678394)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.ruff_cache/
+.coverage
+.mypy_cache/
+*.log
